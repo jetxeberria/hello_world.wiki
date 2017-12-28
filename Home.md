@@ -41,6 +41,15 @@ git status
 ```
 git push
 ```
+## SSH
+Some times it lose its configuration. If publickey permission problems are there, follow [this steps](https://stackoverflow.com/questions/2643502/git-permission-denied-publickey)
+  * cd ~/.ssh
+  * ssh-keygen
+  * cat id_rsa.pub | xclip
+  * Go to "git" website, to the SSH parameters configuration. [Here](https://github.com/settings/keys)
+  * Press "new publickey" and paste the generated key
+  * git config --global user.name "jetxeberria"
+  * git config --global user.email "jetxebemen@gmail.com"
 
 
 
