@@ -52,7 +52,12 @@ Some times it lose its configuration. If publickey permission problems are there
   * git config --global user.email "jetxebemen@gmail.com"
 
 
+# Common usage
 
+* Show an image:
+```
+xdg-open image_file
+```
 
 
 
