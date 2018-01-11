@@ -54,16 +54,26 @@ Some times it lose its configuration. If publickey permission problems are there
 
 # Common usage
 
-* Show an image:
+## Show an image:
 ```
 xdg-open image_file
 ```
 
+## Converting files:
 
-
-
-
-```
-
+### **pdf** to **png**
 
 ```
+gs -sDEVICE=png16m -dTextAlphaBits=4 -r300 -o a.png a.pdf
+```
+
+### **pdf** to **jpg**
+```
+gs -sDEVICE=jpeg -dTextAlphaBits=4 -r300 -o a.jpg a.pdf
+```
+* For multiple pdf files, add: %03d to a.jpg file:
+```
+gs -sDEVICE=jpeg -dTextAlphaBits=4 -r300 -o a%03d.jpg a.pdf
+```
+----
+[Go Up](https://github.com/jetxeberria/hello-world/wiki)
