@@ -41,16 +41,21 @@ git status
 ```
 git push
 ```
-Create a new repository on the command line: Go to the local folder:
-´´´
+Create a new repository on the command line: 
+Go to the local folder ([Source](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)):
+
+```
 git init
 git add .
 git commit -m "first commit"
+```
+
+Go to github.com and create a new repository and in the Quick Setup (automatically displayed) copy the repository name
+
+```
 git remote add origin git@github.com:jetxeberria/repository_name.git
 git push -u origin master
 ```
-
-
 
 ## SSH
 Some times it lose its configuration. If publickey permission problems are there, follow [this steps](https://stackoverflow.com/questions/2643502/git-permission-denied-publickey)
