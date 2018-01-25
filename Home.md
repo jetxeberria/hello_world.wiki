@@ -74,6 +74,11 @@ Some times it lose its configuration. If publickey permission problems are there
 ```
 xdg-open image_file
 ```
+xdg-open opens the Gnome open viewer, that points to Eye of Gnome, that could be faster called as:
+
+```
+eog image_file
+```
 
 ## Converting files:
 
