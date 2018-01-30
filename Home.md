@@ -79,16 +79,22 @@ xdg-open opens the Gnome open viewer, that points to Eye of Gnome, that could be
 ```
 eog image_file
 ```
+## Managing PDF's
 
-## Converting files:
+### Opening files:
+```
+gnome-open pdf_filename.pdf
+```
 
-### **pdf** to **png**
+### Converting files:
+
+#### **pdf** to **png**
 
 ```
 gs -sDEVICE=png16m -dTextAlphaBits=4 -r300 -o a.png a.pdf
 ```
 
-### **pdf** to **jpg**
+#### **pdf** to **jpg**
 ```
 gs -sDEVICE=jpeg -dTextAlphaBits=4 -r300 -o a.jpg a.pdf
 ```
@@ -96,5 +102,37 @@ gs -sDEVICE=jpeg -dTextAlphaBits=4 -r300 -o a.jpg a.pdf
 ```
 gs -sDEVICE=jpeg -dTextAlphaBits=4 -r300 -o a%03d.jpg a.pdf
 ```
+
+### Transforming PDF's
+
+Note: If the file doesn't conform to Adobe's published PDF specification 'pdftk' will throw an error. Then it would be better to use 'gs' command by default ([source](https://linuxcommando.blogspot.com.es/2014/01/how-to-split-up-pdf-files-part-2.html)):
+```
+gs -sDEVICE=pdfwrite -dNOPAUSE -dBATCH -dSAFER -dFirstPage=1 
+-dLastPage=4 -sOutputFile=outputT4.pdf T4.pdf
+```
+
+Alternatively: with pdftk ([source](https://linuxcommando.blogspot.com.es/2013/02/splitting-up-is-easy-for-pdf-file.html)):  
+
+#### Install pdftk
+```
+sudo apt-get update
+sudo apt-get install pdftk
+```
+
+#### Select pages from pdf to another pdf
+'cat' and 'output' are pdftk's arguments
+```
+pdftk myoldfile.pdf cat 1 2 4-5 output mynewfile.pdf
+```
+#### Split full pdf in separated pages
+```
+pdftk myoldfile.pdf burst
+```
+
+#### Merge separated pages in a pdf
+```
+pdftk pg_0001.pdf pg_0002.pdf pg_0003.pdf pg_0004.pdf pg_0005.pdf output mynewfile.pdf
+```
+
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
