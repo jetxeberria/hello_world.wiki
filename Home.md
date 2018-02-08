@@ -1,5 +1,25 @@
 Welcome to the hello-world wiki!
 
+# Clean up memory
+
+### Clean APT Cache ([Source](http://www.omgubuntu.co.uk/2016/08/5-ways-free-up-space-on-ubuntu))
+Know how big apt-cache is:
+```
+sudo du -sh /var/cache/apt/archives
+```
+Clean it:
+```
+sudo apt-get clean
+```
+### Remove old kernels (carefully)
+```
+sudo apt-get autoremove --purge
+```
+### Remove packages and dependencies no longer required
+```
+sudo apt-get autoremove
+```
+
 # Git
 
 
