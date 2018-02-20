@@ -3,10 +3,17 @@ Welcome to the hello-world wiki!
 # Clean up memory
 
 ### Monitor Memory Usage
-
+With GNOME application
 ```
 gnome-system-monitor
 ```
+With watch & free command
+```
+watch -n 5 free -h
+```
+
+
+
 
 ### Clean APT Cache ([Source](http://www.omgubuntu.co.uk/2016/08/5-ways-free-up-space-on-ubuntu))
 Know how big apt-cache is:
