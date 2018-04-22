@@ -118,6 +118,11 @@ Example:
 ln -s /home/jetxeberri/Documents/Studies/Informatica/ROS/ ~/ros_dir
 ```
 
+## Open folder manager (GUI)
+```
+xdg-open /folder/path
+```
+
 ## Show an image:
 ```
 xdg-open image_file
