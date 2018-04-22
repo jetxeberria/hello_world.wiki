@@ -103,6 +103,21 @@ Some times it lose its configuration. If publickey permission problems are there
 
 # Common usage
 
+## Link to a file/directory:
+With *ln*:
+* For a file   
+```
+ln /absolute/path/of/target_file link_name
+```
+* For a directory use symbolic links   
+```
+ln -s /absolute/path/of/target_file_or_folder link_name
+```
+Example:   
+```
+ln -s /home/jetxeberri/Documents/Studies/Informatica/ROS/ ~/ros_dir
+```
+
 ## Show an image:
 ```
 xdg-open image_file
