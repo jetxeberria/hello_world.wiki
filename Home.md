@@ -187,5 +187,32 @@ pdftk myoldfile.pdf burst
 pdftk pg_0001.pdf pg_0002.pdf pg_0003.pdf pg_0004.pdf pg_0005.pdf output mynewfile.pdf
 ```
 
+### Changing nautilus shortcuts
+
+Change 'delete' shortcut to need just the 'delete' key and not <shift> + delete that was by default.
+- Copy original file to have backup of default values.
+```
+cp ~/.config/nautilus/accels  ~/.config/nautilus/accels_original
+```
+
+- Open file:
+```
+vim ~/.config/nautilus/accels
+```
+- Find the order that you want to change. In this case it is <Actions>/DirViewActions/Delete.
+
+```
+cat -n ~/.config/nautilus/accels | grep Delete
+     5	; (gtk_accel_path "<Actions>/DirViewActions/Trash" "Delete")
+    35	; (gtk_accel_path "<Actions>/DirViewActions/LocationDelete" "")
+   133	; (gtk_accel_path "<Actions>/DirViewActions/Delete" "<Shift>Delete")
+```
+- Change last order to new one. To do so, edit the file:
+```
+vim ~/.config/nautilus/accels
+```
+- New line:
+   133	; (gtk_accel_path "<Actions>/DirViewActions/Delete" "<Shift>Delete")
+
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
