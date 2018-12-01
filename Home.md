@@ -122,6 +122,18 @@ ln -s /home/jetxeberri/Documents/Studies/Informatica/ROS/ ~/ros_dir
 ```
 xdg-open /folder/path
 ```
+or
+```
+nautilus /folder/path
+```
+
+## Share a file (without user privileges)
+Add 'usershare owner only = false' to section '[global]' of file /etc/samba/smb.conf
+
+Restart samba service:
+```
+sudo service smbd restart
+```
 
 ## Show an image:
 ```
