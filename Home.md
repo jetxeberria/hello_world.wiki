@@ -4,11 +4,8 @@
 #### Index
 * [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
 * [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
-* [3. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
-* [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
-* [5. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
-* [6. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
-* [7. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
+* [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
 
 # [1. Memory](https://github.com/jetxeberria/hello-world/wiki/Memory)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
@@ -24,7 +21,21 @@
 
 
 # [4. Common usage](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4-common-usage)
-
+  * [4.1 Link to a file/directory](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#41-link-to-a-filedirectory) 
+  * [4.2 Open folder manager (GUI)](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#42-open-folder-manager-gui) 
+  * [4.3 Share a file](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#43-share-a-file) 
+  * [4.4 Show an image](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#44-show-an-image)  
+  * [4.5 Managing PDF's](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#45-managing-pdfs)  
+    * [4.5.1 Opening files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#451-opening-files)
+    * [4.5.2 Converting files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#452-converting-files)
+      * [4.5.2.1 pdf to png](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4521-pdf-to-png)
+      * [4.5.2.2 pdf to jpg](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4522-pdf-to-jpg)
+    * [4.5.3 Transforming PDF's](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#453-transforming-pdfs)
+      * [4.5.3.1 Install pdftk](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4531-install-pdftk)
+      * [4.5.3.2 Select pages from pdf to another pdf](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4532-select-pages-from-pdf-to-another-pdf)
+      * [4.5.3.3 Split full PDF in separated pages](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4533-split-full-pdf-in-separated-pages)
+      * [4.5.3.4 Merge separated pages in a pdf](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4534-merge-separated-pages-in-a-pdf)
+    * [4.5.4 Changing nautilus shortcuts](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#454-changing-nautilus-shortcuts)
 
 
 ----
