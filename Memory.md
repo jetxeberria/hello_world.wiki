@@ -3,10 +3,10 @@
 ---
 #### Index
 * [1. Memory](https://github.com/jetxeberria/hello-world/wiki#memory)  
-  * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki#11-monitor-memory-usage)  
-  * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki#12-clean-apt-cache)  
-  * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki#13-remove-old-kernel)  
-  * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki#14-remove-packages-and-dependencies-no-longer-required)  
+  * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
+  * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/Memory#12-clean-apt-cache)  
+  * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/Memory#13-remove-old-kernel)  
+  * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/Memory#14-remove-packages-and-dependencies-no-longer-required)  
 
 ---
 
