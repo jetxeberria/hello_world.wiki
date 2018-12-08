@@ -2,7 +2,7 @@
 * [B. Global Index](https://github.com/jetxeberria/hello-world/wiki/global-index)  
 ---
 #### Index
-* [1. Memory](https://github.com/jetxeberria/hello-world/wiki#memory)  
+* [1. Memory](https://github.com/jetxeberria/hello-world/wiki/Memory#1-memory)  
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
   * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/Memory#12-clean-apt-cache)  
   * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/Memory#13-remove-old-kernel)  
