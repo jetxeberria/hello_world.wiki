@@ -2,7 +2,13 @@
 * [B. Global Index](https://github.com/jetxeberria/hello-world/wiki/global-index)  
 ---
 #### Index
-* [1. Memory](https://github.com/jetxeberria/hello-world/wiki/wiki#1-memory)  
+* [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
+* [3. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [5. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [6. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+* [7. Common Usage](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
 
 # [1. Memory](https://github.com/jetxeberria/hello-world/wiki/Memory)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
@@ -10,7 +16,7 @@
   * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/Memory#13-remove-old-kernel)  
   * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/Memory#14-remove-packages-and-dependencies-no-longer-required)  
 
-# Git
+# [2. Git](https://github.com/jetxeberria/hello-world/wiki/git)
 
 
 - Include link
