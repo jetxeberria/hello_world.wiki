@@ -10,11 +10,9 @@
 
 ---
 
-# Napar Lan-sare
+# 1. Memory
 
-## 1. Memory
-
-### 1.1 Monitor Memory Usage
+## 1.1 Monitor Memory Usage
  
 With GNOME application
 ```
@@ -25,7 +23,7 @@ With watch & free command
 watch -n 5 free -h
 ```
 
-### 1.2 Clean APT Cache
+## 1.2 Clean APT Cache
 
 Know how big apt-cache is:
 ```
@@ -36,13 +34,13 @@ Clean it:
 sudo apt-get clean
 ```
 
-### 1.3 Remove old kernel 
+## 1.3 Remove old kernel 
 
 ```
 sudo apt-get autoremove --purge
 ```
 
-### 1.4 Remove packages and dependencies no longer required
+## 1.4 Remove packages and dependencies no longer required
 ```
 sudo apt-get autoremove
 ```
