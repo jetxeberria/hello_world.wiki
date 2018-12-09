@@ -6,6 +6,7 @@
 * [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
 * [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
 * [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
+---
 
 # [1. Memory](https://github.com/jetxeberria/hello-world/wiki/Memory)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
