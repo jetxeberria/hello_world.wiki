@@ -2,26 +2,29 @@
 * [B. Global Index](https://github.com/jetxeberria/hello-world/wiki/global-index)  
 ---
 #### Index
-* [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
-* [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
-* [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
-* [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
+* [Linux Notes](https://github.com/jetxeberria/hello-world/wiki#linux-notes)
+  * [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+  * [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
+  * [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
+  * [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
 ---
 
-# [1. Memory](https://github.com/jetxeberria/hello-world/wiki/Memory)
+# Linux Notes
+
+## 1. [Memory](https://github.com/jetxeberria/hello-world/wiki/Memory)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/Memory#11-monitor-memory-usage)  
   * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/Memory#12-clean-apt-cache)  
   * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/Memory#13-remove-old-kernel)  
   * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/Memory#14-remove-packages-and-dependencies-no-longer-required)  
 
-# [2. Git](https://github.com/jetxeberria/hello-world/wiki/2.-git#2-git)
+## 2. [Git](https://github.com/jetxeberria/hello-world/wiki/2.-git#2-git)
 
 
-# [3. SSH](https://github.com/jetxeberria/hello-world/wiki/3.-ssh#3-ssh)
+## 3. [SSH](https://github.com/jetxeberria/hello-world/wiki/3.-ssh#3-ssh)
 
 
 
-# [4. Common usage](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4-common-usage)
+## 4. [Common usage](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4-common-usage)
   * [4.1 Link to a file/directory](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#41-link-to-a-filedirectory) 
   * [4.2 Open folder manager (GUI)](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#42-open-folder-manager-gui) 
   * [4.3 Share a file](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#43-share-a-file) 
