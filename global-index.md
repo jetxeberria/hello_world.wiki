@@ -28,3 +28,5 @@
         * [4.5.3.3 Split full PDF in separated pages](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4533-split-full-pdf-in-separated-pages)
         * [4.5.3.4 Merge separated pages in a pdf](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#4534-merge-separated-pages-in-a-pdf)
       * [4.5.4 Changing nautilus shortcuts](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#454-changing-nautilus-shortcuts)
+    * [4.6 Searching files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#46-searching-files)  
+      * [4.6.1 Searching inside files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#461-searching-inside-files)
