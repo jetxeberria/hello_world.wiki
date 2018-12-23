@@ -44,8 +44,9 @@
   * [4.6 Searching files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#46-searching-files)  
     * [4.6.1 Searching inside files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#461-searching-inside-files)
 
-  * [5. System Management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#5-system-management)
-    * [5.1](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#51-run-when-new-terminal-opens)
-    * [5.2](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up)
+## 5. [System Management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#5-system-management)
+  * [5.1 Run when new terminal opens](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#51-run-when-new-terminal-opens) 
+  * [5.2 Run on Start Up](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up) 
+
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
