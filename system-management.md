@@ -19,4 +19,4 @@ Don't append at bottom, file must end with 'exit 0'
 
 
 ----
-[Go Up](https://github.com/jetxeberria/hello-world/wiki/system-management#5.-system-management)
+[Go Up](https://github.com/jetxeberria/hello-world/wiki/system-management#5-system-management)
