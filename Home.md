@@ -46,7 +46,11 @@
 
 ## 5. [System Management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#5-system-management)
   * [5.1 Run when new terminal opens](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#51-run-when-new-terminal-opens) 
-  * [5.2 Run on Start Up](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up) 
+  * [5.2 Run on Start Up](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up)
+
+## 6. [Vim](https://github.com/jetxeberria/hello-world/wiki/6.-vim#6-vim)  
+  * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
+  * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management)  
 
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
