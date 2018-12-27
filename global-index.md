@@ -30,3 +30,6 @@
       * [4.5.4 Changing nautilus shortcuts](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#454-changing-nautilus-shortcuts)
     * [4.6 Searching files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#46-searching-files)  
       * [4.6.1 Searching inside files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#461-searching-inside-files)
+
+---
+[Go Up](https://github.com/jetxeberria/hello-world/wiki/global-index-of-linux-notes)
