@@ -32,4 +32,4 @@
       * [4.6.1 Searching inside files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#461-searching-inside-files)
 
 ---
-[Go Up](https://github.com/jetxeberria/hello-world/wiki/global-index-of-linux-notes)
+[Go Up](https://github.com/jetxeberria/hello-world/wiki/global-index#global-index-of-linux-notes)
