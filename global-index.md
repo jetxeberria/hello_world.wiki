@@ -30,6 +30,11 @@
       * [4.5.4 Changing nautilus shortcuts](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#454-changing-nautilus-shortcuts)
     * [4.6 Searching files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#46-searching-files)  
       * [4.6.1 Searching inside files](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#461-searching-inside-files)
-
+  * [5. System Management](https://github.com/jetxeberria/hello-world/wiki#5-system-management)  
+    * [5.1 Run when new terminal opens](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#51-run-when-new-terminal-opens) 
+    * [5.2 Run on Start Up](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up)   
+  * [6. Vim](https://github.com/jetxeberria/hello-world/wiki#6-vim)  
+    * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
+    * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management) 
 ---
 [Go Up](https://github.com/jetxeberria/hello-world/wiki/global-index#global-index-of-linux-notes)
