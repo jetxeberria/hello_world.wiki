@@ -12,11 +12,12 @@
 
 # Linux Notes
 
-## 1. [Memory](https://github.com/jetxeberria/hello-world/wiki/1.-memory#1-memory)
+## 1. [Memory & Packages](https://github.com/jetxeberria/hello-world/wiki/1.-memory#1-memory--packages)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/1.-memory#11-monitor-memory-usage)  
   * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/1.-memory#12-clean-apt-cache)  
   * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/1.-memory#13-remove-old-kernel)  
   * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/1.-memory#14-remove-packages-and-dependencies-no-longer-required)  
+  * [1.5 Remove a specific package](https://github.com/jetxeberria/hello-world/wiki/1.-memory#15-remove-a-specific-package)
 
 ## 2. [Git](https://github.com/jetxeberria/hello-world/wiki/2.-git#2-git)
 
