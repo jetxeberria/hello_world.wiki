@@ -48,6 +48,8 @@
 ## 5. [System Management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#5-system-management)
   * [5.1 Run when new terminal opens](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#51-run-when-new-terminal-opens) 
   * [5.2 Run on Start Up](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#52-run-on-start-up)
+    * [5.2.1 Generate a log to the commands run in rc.local](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#521-generate-a-log-to-the-commands-run-in-rclocal) 
+    * [5.2.2 Running a script in background](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#522-running-a-script-in-background) 
 
 ## 6. [Vim](https://github.com/jetxeberria/hello-world/wiki/6.-vim#6-vim)  
   * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
