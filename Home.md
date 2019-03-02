@@ -8,6 +8,8 @@
   * [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
   * [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
   * [5. System Management](https://github.com/jetxeberria/hello-world/wiki#5-system-management)
+  * [6. Vim](https://github.com/jetxeberria/hello-world/wiki#6-vim)
+  * [7. Miscellaneous](https://github.com/jetxeberria/hello-world/wiki#7-miscellaneous)
 ---
 
 # Linux Notes
@@ -55,6 +57,9 @@
 ## 6. [Vim](https://github.com/jetxeberria/hello-world/wiki/6.-vim#6-vim)  
   * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
   * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management)  
+
+## 7. [Miscellaneous](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
+  * [7.1 Highlight mouse pointer](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#71-highlight-mouse-pointer)
 
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
