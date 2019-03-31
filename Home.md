@@ -16,11 +16,12 @@
 
 ## 1. [Memory & Packages](https://github.com/jetxeberria/hello-world/wiki/1.-memory#1-memory--packages)
   * [1.1 Monitor memory usage](https://github.com/jetxeberria/hello-world/wiki/1.-memory#11-monitor-memory-usage)  
-  * [1.2 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/1.-memory#12-clean-apt-cache)  
-  * [1.3 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/1.-memory#13-remove-old-kernel)  
-  * [1.4 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/1.-memory#14-remove-packages-and-dependencies-no-longer-required)  
-  * [1.5 Remove a specific package](https://github.com/jetxeberria/hello-world/wiki/1.-memory#15-remove-a-specific-package)
-  * [1.6 Clean /tmp contents](https://github.com/jetxeberria/hello-world/wiki/1.-memory#16-clean-tmp-contents)
+  * [1.2 Take contents away from root partition](https://github.com/jetxeberria/hello-world/wiki/1.-memory#12-take-contents-away-from-root-partition)  
+  * [1.3 Clean APT Cache](https://github.com/jetxeberria/hello-world/wiki/1.-memory#13-clean-apt-cache)  
+  * [1.4 Remove old kernel](https://github.com/jetxeberria/hello-world/wiki/1.-memory#14-remove-old-kernel)  
+  * [1.5 Remove packages and dependencies no longer required](https://github.com/jetxeberria/hello-world/wiki/1.-memory#15-remove-packages-and-dependencies-no-longer-required)  
+  * [1.6 Remove a specific package](https://github.com/jetxeberria/hello-world/wiki/1.-memory#16-remove-a-specific-package)
+  * [1.7 Clean /tmp contents](https://github.com/jetxeberria/hello-world/wiki/1.-memory#17-clean-tmp-contents)
 
 ## 2. [Git](https://github.com/jetxeberria/hello-world/wiki/2.-git#2-git)
 
