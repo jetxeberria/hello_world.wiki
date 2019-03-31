@@ -3,7 +3,7 @@
 ---
 #### Index
 * [Linux Notes](https://github.com/jetxeberria/hello-world/wiki#linux-notes)
-  * [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory)  
+  * [1. Memory](https://github.com/jetxeberria/hello-world/wiki#1-memory--packages)  
   * [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
   * [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
   * [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
