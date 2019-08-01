@@ -58,6 +58,8 @@
   * [5.4 System checking](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#54-system-checking) 
     * [5.4.1 Existing users](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#541-existing-users) 
     * [5.4.2 Existing groups](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#542-existing-groups) 
+  * [5.5 User management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#55-user-management) 
+    * [5.5.1 Include user to group](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#551-include-user-to-group) 
 
 ## 6. [Vim](https://github.com/jetxeberria/hello-world/wiki/6.-vim#6-vim)  
   * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
