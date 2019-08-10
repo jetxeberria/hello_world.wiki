@@ -44,7 +44,10 @@
       * [5.4.2 Existing groups](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#542-existing-groups) 
     * [5.5 User management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#55-user-management) 
       * [5.5.1 Include user to group](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#551-include-user-to-group) 
-  
+    * [5.6 System Management](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#56-system-management) 
+    * [5.6.1 systemctl](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#561-systemctl)
+    * [5.6.2 journalctl](https://github.com/jetxeberria/hello-world/wiki/5.-system-management#562-journalctl) 
+
   * [6. Vim](https://github.com/jetxeberria/hello-world/wiki#6-vim)  
     * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
     * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management) 
