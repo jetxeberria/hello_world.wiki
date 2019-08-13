@@ -75,7 +75,7 @@
 ## 7. [Miscellaneous](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
   * [7.1 Highlight mouse pointer](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#71-highlight-mouse-pointer)
 
-## [8. Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
+## 8. [Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
   * [8.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/8.-docker#81-basic-commands)
 
 ## 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
