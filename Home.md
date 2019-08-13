@@ -78,7 +78,7 @@
 ## 8. [Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
   * [8.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/8.-docker#81-basic-commands)
 
-## 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
-  * [9.1 Run jenkins](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#71-highlight-mouse-pointer)
+## 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins)  
+  * [9.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins#91-basic-commands)
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
