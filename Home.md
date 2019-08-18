@@ -26,6 +26,8 @@
   * [1.7 Clean /tmp contents](https://github.com/jetxeberria/hello-world/wiki/1.-memory#17-clean-tmp-contents)
 
 ## 2. [Git](https://github.com/jetxeberria/hello-world/wiki/2.-git#2-git)
+  * [2.1 Simple usage](https://github.com/jetxeberria/hello-world/wiki/2.-git#21-simple-usage)  
+  * [2.2 Modify configuration](https://github.com/jetxeberria/hello-world/wiki/2.-git#22-modify-configuration)  
 
 
 ## 3. [SSH](https://github.com/jetxeberria/hello-world/wiki/3.-ssh#3-ssh)
