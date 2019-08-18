@@ -13,6 +13,7 @@
   * [2. Git](https://github.com/jetxeberria/hello-world/wiki#2-git)  
     * [2.1 Simple usage](https://github.com/jetxeberria/hello-world/wiki/2.-git#21-simple-usage)  
     * [2.2 Modify configuration](https://github.com/jetxeberria/hello-world/wiki/2.-git#22-modify-configuration)  
+    * [2.3 Ignore files](https://github.com/jetxeberria/hello-world/wiki/2.-git#23-ignore-files)  
   * [3. SSH](https://github.com/jetxeberria/hello-world/wiki#3-ssh)  
   * [4. Common Usage](https://github.com/jetxeberria/hello-world/wiki#4-common-usage)  
     * [4.1 Link to a file/directory](https://github.com/jetxeberria/hello-world/wiki/4.-common-usage#41-link-to-a-filedirectory) 
