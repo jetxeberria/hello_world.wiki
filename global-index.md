@@ -55,13 +55,13 @@
     * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
     * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management) 
 
-  * 7. [Miscellaneous](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
+  * [7. Miscellaneous](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
     * [7.1 Highlight mouse pointer](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#71-highlight-mouse-pointer)
 
-  * 8. [Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
+  * [8. Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
     * [8.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/8.-docker#81-basic-commands)
 
-  * 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins)  
+  * [9. Jenkins](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins)  
     * [9.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins#91-basic-commands)
 
   * [10. Pypiserver](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#10-pypiserver)  
