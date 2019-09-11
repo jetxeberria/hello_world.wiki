@@ -82,5 +82,11 @@
 
 ## 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins)  
   * [9.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins#91-basic-commands)
+
+## 10. [Pypiserver](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#10-pypiserver)  
+  * [10.1 On local](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#101-on-local)
+    * [10.1.1 Launch local pypi-server](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#1011-launch-local-pypi-server)
+    * [10.1.2 Upload package to local pypi-server](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#1012-upload-package-to-local-pypi-server)
+
 ----
 [Go Up](https://github.com/jetxeberria/hello-world/wiki)
