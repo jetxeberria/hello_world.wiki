@@ -12,7 +12,7 @@
   * [7. Miscellaneous](https://github.com/jetxeberria/hello-world/wiki#7-miscellaneous)
   * [8. Docker](https://github.com/jetxeberria/hello-world/wiki#8-docker)
   * [9. Jenkins](https://github.com/jetxeberria/hello-world/wiki#9-jenkins)
-  * [10. Pypiserver](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#10-pypiserver)  
+  * [10. Pypiserver](https://github.com/jetxeberria/hello-world/wiki#10-pypiserver)  
 ---
 
 # Linux Notes
