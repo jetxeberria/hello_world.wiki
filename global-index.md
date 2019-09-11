@@ -54,5 +54,20 @@
   * [6. Vim](https://github.com/jetxeberria/hello-world/wiki#6-vim)  
     * [6.1 Include configuration by default](https://github.com/jetxeberria/hello-world/wiki/6.-vim#61-include-configuration-by-default) 
     * [6.2 Tabs management](https://github.com/jetxeberria/hello-world/wiki/6.-vim#62-tabs-management) 
+
+  * 7. [Miscellaneous](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#7-miscellaneous)
+    * [7.1 Highlight mouse pointer](https://github.com/jetxeberria/hello-world/wiki/7.-Miscellaneous#71-highlight-mouse-pointer)
+
+  * 8. [Docker](https://github.com/jetxeberria/hello-world/wiki/8.-docker)  
+    * [8.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/8.-docker#81-basic-commands)
+
+  * 9. [Jenkins](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins)  
+    * [9.1 Basic commands](https://github.com/jetxeberria/hello-world/wiki/9.-jenkins#91-basic-commands)
+
+  * [10. Pypiserver](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#10-pypiserver)  
+    * [10.1 On local](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#101-on-local)
+      * [10.1.1 Launch local pypi-server](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#1011-launch-local-pypi-server)
+      * [10.1.2 Upload package to local pypi-server](https://github.com/jetxeberria/hello-world/wiki/10.-pypiserver#1012-upload-package-to-local-pypi-server)
+
 ---
 [Go Up](https://github.com/jetxeberria/hello-world/wiki/global-index#global-index-of-linux-notes)
